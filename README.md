@@ -109,6 +109,6 @@ This project demonstrates understanding of:
 
 ## 👨‍💻 Author
 
-Minhaj Ahmad  
+Saandeep Kumar  
 Built as part of LLM deep learning exploration.
 
